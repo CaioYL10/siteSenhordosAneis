@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script defer src="script.js"></script>
+    <title>Senhor dos Aneis</title>
+</head>
+<body>
+    <div class="container">
+        <div class="wallpaper">
+        <nav>
+            <!-- <svg viewBox="0 0 1440 100" preserveAspectRatio="none" style=" top: 0; position: absolute; display:block; width:100%; height:130px;"><path fill="#5A3620" d="M0,100 C300,40 500,120 720,80 C960,120 1140,40 1440,100 L1440,0 L0,0 Z"> </path></svg> -->
+            <img src="img/logo.png" alt="">
+            <ul>
+                <li><a href="#destino">Mapa</a></li>
+                <li><a href="#destino2">Personagens</a></li>
+                <li><a href="#destino3">Tour</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <script type="module" src="https://unpkg.com/@splinetool/viewer@1.12.67/build/spline-viewer.js"></script>
+            <spline-viewer id="anel" loading-anim-type="none" url="https://prod.spline.design/kncblUT1qERg4nXx/scene.splinecode"></spline-viewer>
+            <div id="tampa"></div>
+
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none" class="wave">
+                <path d="M0,80 
+                        C150,40 300,120 450,80 
+                        C600,40 750,120 900,80 
+                        C1050,40 1200,120 1440,80 
+                        L1440,120 L0,120 Z" 
+                        fill="#7B4F2E">
+                </path>
+            </svg>
+        </main>
+        </div>
+        <section id="destino" class="section1">
+            <div class="mapa">
+                <img src="img/mapa.png" alt="">
+            </div>
+            <div class="informs">
+                <div class="cards-informs" id="card1">
+                    <p id="title">Eriador <i class="fa-solid fa-angle-down"></i></p>
+                </div>
+                <div class="cards-informs" id="card2">
+                    <p id="title">Rhovanion <i class="fa-solid fa-angle-down"></i></p>
+                </div>
+                <div class="cards-informs" id="card3">
+                    <p id="title">Gondor <i class="fa-solid fa-angle-down"></i></p>
+                </div>
+                <div class="cards-informs" id="card4">
+                    <p id="title">Rohan <i class="fa-solid fa-angle-down"></i></p>
+                </div>
+                <div class="cards-informs" id="card5">
+                    <p id="title">Mordor <i class="fa-solid fa-angle-down"></i></p>
+                </div>
+                <div class="cards-informs" id="card6">
+                    <p id="title">Valfenda <i class="fa-solid fa-angle-down"></i></p>
+                </div>
+            </div>
+
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none" class="wave-invert">
+                <path d="M0,80 
+                        C150,40 300,120 450,80 
+                        C600,40 750,120 900,80 
+                        C1050,40 1200,120 1440,80 
+                        L1440,120 L0,120 Z"
+                        fill="#7B4F2E">
+                </path>
+            </svg>
+        </section>
+        <section id="destino2" class="section2">    
+        <div class="cards2">
+            <!-- Card 1 -->
+            <div class="card2">
+                <a href="https://tolkiengateway.net/wiki/Frodo_Baggins">
+                <img
+                    src="personagensLordofRings/frodo.jpg"
+                    alt="Imagem Frodo"
+                    loading="lazy"
+                />
+                <div class="card-title">Personagens</div>
+                </a>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card2">
+                <a href="https://tolkiengateway.net/wiki/Aragorn">
+                <img
+                    src="personagensLordofRings/aragorn.png"
+                    alt="Imagem Aragorn"
+                    loading="lazy"
+                />
+                <div class="card-title">Personagens</div>
+                </a>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card2">
+                <a href="https://tolkiengateway.net/wiki/Gandalf">
+                <img
+                    src="personagensLordofRings/Gandalf.jpg"
+                    alt="Imagem Gandalf"
+                    loading="lazy"
+                />
+                <div class="card-title">Personagens</div>
+                </a>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="card2">
+                <a href="https://tolkiengateway.net/wiki/Gimli">
+                <img
+                    src="personagensLordofRings/gimli.jpeg"
+                    alt="Imagem Gimli"
+                    loading="lazy"
+                />
+                <div class="card-title">Personagens</div>
+                </a>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="card2">
+                <a href="https://tolkiengateway.net/wiki/Gollum">
+                <img
+                    src="personagensLordofRings/golum.jpg"
+                    alt="Imagem Gollum"
+                    loading="lazy"
+                />
+                <div class="card-title">Personagens</div>
+                </a>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="card2">
+                <a href="https://tolkiengateway.net/wiki/Legolas">
+                <img
+                    src="personagensLordofRings/legolas.png"
+                    alt="Imagem Legolas"
+                    loading="lazy"
+                />
+                <div class="card-title">Personagens</div>
+                </a>
+            </div>
+
+            <!-- Card 7 -->
+            <div class="card2">
+                <a href="https://tolkiengateway.net/wiki/Sauron">
+                <img
+                    src="personagensLordofRings/sauron.jpg"
+                    alt="Imagem Sauron"
+                    loading="lazy"
+                />
+                <div class="card-title">Personagens</div>
+                </a>
+            </div>
+
+            <!-- Card 8 -->
+            <div class="card2">
+                <a href="https://tolkiengateway.net/wiki/Saruman">
+                <img
+                    src="personagensLordofRings/sauroman.jpg"
+                    alt="Imagem Saruman"
+                    loading="lazy"
+                />
+                <div class="card-title">Personagens</div>
+                </a>
+            </div>
+
+            <!-- Card 9 -->
+            <div class="card2">
+                <a href="https://tolkiengateway.net/wiki/Samwise_Gamgee">
+                <img
+                    src="personagensLordofRings/samwise.jpg"
+                    alt="Imagem Samwise"
+                    loading="lazy"
+                />
+                <div class="card-title">Personagens</div>
+                </a>
+            </div>
+
+            <!-- Card 10 -->
+            <div class="card2">
+                <a href="https://tolkiengateway.net/wiki/Merry_Gardner">
+                <img
+                    src="personagensLordofRings/merry.jpg"
+                    alt="Imagem Merry and Pippins"
+                    loading="lazy"
+                />
+                <div class="card-title">Personagens</div>
+                </a>
+            </div>
+        </div>
+        </section>
+        <section id="destino3" class="section3">
+            <p>A Cabana Hobbit</p>
+            <div class="sketchfab-embed-wrapper tamanho"> <iframe title="Bilbo Baggins House Diorama" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/3d8742bdaa19441d9b27fcc8a27bc1c2/embed"> </iframe></div>
+        </section>
+        <footer>
+            <p>Senai - Desenvolvido Para fins Educativos</p>
+        </footer>
+    </div>
+</body>
+</html>
